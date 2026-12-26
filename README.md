@@ -1,19 +1,19 @@
-<h1 align="center">Hi 👋, I'm David Berger</h1>
+<h1 align="center">Hi 👋, My name is David Berger</h1>
 <h3 align="center">Software Engineer at Ex Libris</h3>
 
-I love building software—from multi-year research tools to small apps for family and teams.
+I love to build software.
+I recently deployed a beta version of a research project that I've been working on for more than 2 years, called [Eitz Habina](https://github.com/David-YY-Berger/Eitz-Habina).
 
-### Featured Project
-* **[Eitz Habina](https://github.com/David-YY-Berger/Eitz-Habina)** — A research project in beta after 2+ years of development.
-
-### Side Projects
-* **[Saprili](https://github.com/David-YY-Berger/Saprili)** — A Chrome extension that turns real photos and family stories into a children's book.
-* **[EyeSeeGood](https://github.com/David-YY-Berger/EyeSeeGood)** — A pre-AI team-bonding tool for sharing anonymous appreciation.
-* **Med_watch** — A personal knowledge base for tracking medical notes and issues.
+I do other small projects, mainly for family members, like:
+* [Saprili](https://github.com/David-YY-Berger/Saprili) - a chrome extension that creates a children book from real images and narratives about a family
+* [EyeSeeGood](https://github.com/David-YY-Berger/EyeSeeGood) - a program i made (before AI!!!) faciliate a team bonding activity - where players have the opportunity to share (fully anonymously) good things that they see in other people
+* Med_watch - a knowledge base I made to help track medical issues (from Dr notes)
 
 Happy to hear from you :)
 
-### Connect
-<a href="https://linkedin.com/in/david-yy-berger/">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-</a>
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+  <a href="https://linkedin.com/in/david-yy-berger/" target="_blank" rel="noopener noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+</p>
