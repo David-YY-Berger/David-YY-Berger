@@ -7,7 +7,7 @@ I recently deployed a beta version of a research project that I've been working 
 I do other small projects, mainly for family members, like:
 * [Saprili](https://github.com/David-YY-Berger/Saprili) - a chrome extension that creates a children book from real images and narratives about a family
 * [EyeSeeGood](https://github.com/David-YY-Berger/EyeSeeGood) - a program i made (before AI!!!) faciliate a team bonding activity - where players have the opportunity to share (fully anonymously) good things that they see in other people
-* Med_watch - a knowledge base I made to help track medical issues (from Dr notes)
+* Med_watch - an interactive, ai-powered knowledge base I made for someone to help track their medical issues (50+ Dr notes and exams with 9 different doctors )
 
 Happy to hear from you :)
 
